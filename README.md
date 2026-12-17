@@ -10,6 +10,12 @@ GlassDesk turns a Sidecar iPad or a second monitor into a teleprompter display. 
 
 A free, open-source Mac utility from [Limited Edition Jonathan](https://limitededitionjonathan.com/).
 
+## Picture guides
+
+Select either image to read it at full size.
+
+<a href="docs/GlassDesk-how-it-works.png"><img src="docs/GlassDesk-how-it-works.png" width="48%" alt="How the glass and the Mac pointer line up"></a> <a href="docs/GlassDesk-install.png"><img src="docs/GlassDesk-install.png" width="48%" alt="Five-step illustrated installation guide"></a>
+
 ## What you need
 
 - An Apple silicon Mac running macOS 15 or later. The tested setup used macOS 26.6.2 and a landscape Sidecar iPad. Other arrangements can behave differently.
