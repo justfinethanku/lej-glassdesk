@@ -1,0 +1,19 @@
+name: macOS build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Compile and run local checks
+        run: ./build.sh
+      - name: Verify app bundle
+        run: |
+          plutil -lint .build/GlassDesk.app/Contents/Info.plist
+          codesign --verify --strict .build/GlassDesk.app
+          test -s .build/GlassDesk.app/Contents/Resources/GlassDesk.icns

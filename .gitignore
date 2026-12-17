@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+Backups/
+dist/
+*.app/
+*.zip
+*.dSYM/
+*.xcuserstate
+.env*
